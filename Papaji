@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SoundMax Headphones Shop</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #111;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #222;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00ffcc;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .price {
+            color: green;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #111;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin-top: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #00ffcc;
+            color: black;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎧 SoundMax Headphones</h1>
+    <p>Premium Sound | Best Prices</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Our Best Headphones</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Gaming Headphones">
+            <h3>Gaming Headset X1</h3>
+            <p>7.1 Surround Sound</p>
+            <p class="price">₹2,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Wireless Headphones">
+            <h3>Wireless Bass Pro</h3>
+            <p>40H Battery Life</p>
+            <p class="price">₹3,499</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Noise Cancelling">
+            <h3>Noise Cancel Max</h3>
+            <p>Active Noise Cancellation</p>
+            <p class="price">₹4,999</p>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200" alt="Studio Headphones">
+            <h3>Studio Pro</h3>
+            <p>Crystal Clear Audio</p>
+            <p class="price">₹5,499</p>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 SoundMax Headphones | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
